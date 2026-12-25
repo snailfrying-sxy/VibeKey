@@ -1,0 +1,13 @@
+/.idea/
+/data/
+/output/
+/outputs/
+/pcb-project/
+/tmp/
+/checks/
+**/*.kicad_prl
+**/*-backups/
+**/fp-info-cache
+**/~*.lck
+**/__pycache__/
+.env
